@@ -1,0 +1,115 @@
+* {
+box-sizing: border-box;
+margin: 0;
+padding: 0;
+}
+
+body {
+font-family: "Helvetica Neue", Arial, "Hiragino Kaku Gothic ProN", sans-serif;
+background: linear-gradient(180deg, #fff0f5 0%, #f0f9ff 100%);
+color: #333;
+line-height: 1.7;
+min-height: 100vh;
+}
+
+/* ヘッダー（または一番上の見出し周り） */
+header {
+background: linear-gradient(135deg, #ff477e 0%, #ff70a6 50%, #4cc9f0 100%);
+color: #fff;
+text-align: center;
+padding: 3rem 1rem;
+box-shadow: 0 4px 15px rgba(255, 92, 138, 0.25);
+}
+
+header h1, h1 {
+font-size: 2.2rem;
+font-weight: bold;
+letter-spacing: 0.05em;
+margin-bottom: 0.5rem;
+}
+
+main {
+max-width: 960px;
+margin: 2.5rem auto;
+padding: 0 1rem;
+}
+
+h2 {
+border-left: 6px solid #ff5c8a;
+padding-left: 0.8rem;
+margin: 2rem 0 1.2rem;
+font-size: 1.45rem;
+color: #d81159;
+}
+
+h3 {
+font-size: 1.3rem;
+font-weight: bold;
+color: #222;
+margin-bottom: 0.4rem;
+}
+
+p {
+margin-bottom: 0.6rem;
+}
+
+/* カード一覧（class="card-list" がある場合） */
+.card-list {
+display: grid;
+grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+gap: 1.5rem;
+margin-bottom: 3rem;
+}
+
+/* 各会場のブロック（article または .card） */
+article, .card {
+background: #fff;
+padding: 1.5rem;
+border-radius: 14px;
+border-top: 6px solid #ff5c8a;
+box-shadow: 0 4px 12px rgba(0, 0, 0, 0.06);
+margin-bottom: 1.2rem;
+transition: transform 0.2s;
+}
+
+article:nth-child(even), .card:nth-child(even) {
+border-top-color: #4cc9f0;
+}
+
+article:nth-child(3n), .card:nth-child(3n) {
+border-top-color: #ff477e;
+}
+
+article:hover, .card:hover {
+transform: translateY(-4px);
+}
+
+/* タグ（.tag または span） */
+.tag, article span {
+display: inline-block;
+background-color: #ffe5ec;
+color: #d81159;
+font-weight: bold;
+font-size: 0.85rem;
+padding: 0.2rem 0.85rem;
+border-radius: 20px;
+margin-bottom: 0.6rem;
+}
+
+article:nth-child(even) .tag,
+article:nth-child(even) span {
+background-color: #e0f7fa;
+color: #0077b6;
+}
+
+.date {
+font-size: 0.85rem;
+color: #888;
+}
+
+footer {
+text-align: center;
+padding: 2rem;
+color: #777;
+font-size: 0.9rem;
+}
